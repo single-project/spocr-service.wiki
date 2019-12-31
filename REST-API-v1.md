@@ -1,0 +1,89 @@
+# Overview
+
+***
+
+This describes the resources that make up the official SPOCR REST API v1. 
+host=localhost:8112
+
+# Current version
+
+By default, all requests to `https://{host}/api` receive the v1 version of the REST API.
+
+# Schema
+
+All API access is over HTTPS, and accessed from `https://{host}/api`. All data is sent and received as JSON.
+Blank fields are included as `null` instead of being omitted.
+All timestamps return in ISO 8601 format:
+
+`YYYY-MM-DDTHH:MM:SSZ`
+
+# Authentication
+
+There is one way to authenticate through SPOCR API v1. Requests that require authentication will return 401 Unauthorized.
+**Postman example: **
+
+```sh
+POST /auth/signin HTTP/1.1
+Host: localhost:8112
+Authorization: Basic YWt1cnV0aW46MDYwNDgz
+Content-Type: application/json
+Cache-Control: no-cache
+Postman-Token: 061b7573-2165-cb43-5bc1-aff9af9319f6
+
+{
+  "username":"user",
+  "password":"111111"
+}
+```
+
+# Parameters
+
+Many API methods take optional parameters. For GET requests the following parameters can be used to request a list of entities:
+
+| Param  | Description  |
+|---|---|
+| `page` | Page number |
+| `size` |  Page rows limit |
+| `sort` |  Sorting |
+
+# Root endpoint
+
+You can issue a GET request to the root endpoint to get all the endpoint categories that the REST API v1 supports:
+
+```sh
+https://{host}/api
+````
+
+# Client errors
+
+There are three possible types of client errors on API calls that receive request bodies:
+
+1. Sending invalid JSON will result in a `400 Bad Request` response.
+1. Sending the wrong type of JSON values will result in a `400 Bad Request` response.
+1. Sending invalid fields will result in a `422 Unprocessable Entity` response.
+
+Resources may also send custom validation errors (where code is custom). Custom errors will always have a message field describing the error
+
+# HTTP verbs
+
+Where possible, API v1 strives to use appropriate HTTP verbs for each action.
+
+| Verb | Description  |
+|---|---|
+| `GET` | Used for retrieving resources. |
+| `POST` |  Used for creating resources. |
+| `PATCH` |  Used for updating resources with partial JSON data. For instance, an Issue resource has `title` and `body` attributes. A PATCH request may accept one or more of the attributes to update the resource. PATCH is a relatively new and uncommon HTTP verb, so resource endpoints also accept `POST` requests. |
+| `PUT` |  Used for replacing resources or collections. For `PUT` requests with no `body` attribute, be sure to set the `Content-Length` header to zero. |
+| `DELETE` |  Used for deleting resources. |
+
+# Pagination
+
+Requests that return multiple items will be paginated to 200K items by default. You can specify further pages with the ?page parameter. For some resources, you can also set a custom page size up to 100 with the ?size parameter. 
+
+```sh
+https://{host}/api/counterparties?page=2&size=100
+```
+
+# Cross origin resource sharing
+
+The API supports Cross Origin Resource Sharing (CORS) for AJAX requests from any origin. You can read the [CORS W3C Recommendation](http://www.w3.org/TR/cors/), or [this intro](http://code.google.com/p/html5security/wiki/CrossOriginRequestSecurity) from the HTML 5 Security Guide.
