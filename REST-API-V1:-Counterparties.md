@@ -1,5 +1,12 @@
-You can 
-get all entities - `/api/counterparties` and use optional params:
+# Counterparties
+
+## List of counterparties
+
+List all counterparties. You can use the filter query parameter to fetch issues:
+
+`GET /api/counterparties`
+
+**Parameters**
 
 | Param  | Description  | Examepl |
 |---|---|---|
