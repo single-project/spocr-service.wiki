@@ -1,6 +1,6 @@
 # Counterparties
 
-## Get counterparty properties
+## Get a single counterparty
 
 **Request**
 
@@ -84,7 +84,7 @@ List all counterparties. You can use the filter query parameter to fetch issues:
     "totalPages": 200,
     "totalElements": 1000,
     "last": false,
-    "size": 5,
+    "size": 5,`
     "number": 0,
     "sort": {
         "sorted": true,
@@ -94,5 +94,19 @@ List all counterparties. You can use the filter query parameter to fetch issues:
     "numberOfElements": 5,
     "first": true,
     "empty": false
+}
+```
+
+## Edit an Counterparty
+
+`PATCH /api/counterparties/:counterparty_id`
+
+**Request**
+
+```json
+{
+  "name": "New name",
+  "active": "false",
+  "version": 1
 }
 ```
