@@ -1,5 +1,22 @@
 # Counterparties
 
+## Get counterparty properties
+
+**Request**
+
+`GET /api/counterparties/:counterparty_id`
+
+**Response**
+
+```json
+{
+    "id": 1,
+    "name": "Some kind of JName",
+    "active": true,
+    "version": 0
+}
+```
+
 ## List of counterparties
 
 List all counterparties. You can use the filter query parameter to fetch issues:
