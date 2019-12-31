@@ -20,7 +20,6 @@ All timestamps return in ISO 8601 format:
 # Authentication
 
 There is one way to authenticate through SPOCR API v1. Requests that require authentication will return 401 Unauthorized.
-**Postman example: **
 
 ```sh
 POST /auth/signin HTTP/1.1
