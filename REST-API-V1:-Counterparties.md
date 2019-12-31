@@ -8,7 +8,7 @@ List all counterparties. You can use the filter query parameter to fetch issues:
 
 **Parameters**
 
-| Param  | Description  | Examepl |
+| Param  | Description  | Example |
 |---|---|---|
 | `q` | Search by part of name.  | ?q=manu|
 | `active ` |  Sign that entity is active. Available values are `true/false/*`. Default value is `*`. | ?active=true |
