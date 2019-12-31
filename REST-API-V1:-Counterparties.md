@@ -84,7 +84,7 @@ List all counterparties. You can use the filter query parameter to fetch issues:
     "totalPages": 200,
     "totalElements": 1000,
     "last": false,
-    "size": 5,`
+    "size": 5,
     "number": 0,
     "sort": {
         "sorted": true,
