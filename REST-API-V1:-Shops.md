@@ -220,6 +220,8 @@ List all shops. You can use the filter query parameter to fetch issues:
 
 ## Edit an Shop
 
+**Common**
+
 `PATCH /api/shops/:shop_id`
 
 **Request**
@@ -231,5 +233,15 @@ List all shops. You can use the filter query parameter to fetch issues:
   "counterparty": {"id":2}
   "version": 1,
 
+}
+```
+
+**Put ShopType to shop**
+
+`PUT /api/shops/:shop_id`
+
+```json
+{
+  "id": 1
 }
 ```
