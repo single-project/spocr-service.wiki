@@ -92,30 +92,17 @@ List all manufactures. You can use the filter query parameter to fetch issues:
 }
 ```
 
-## Edit an Shop
+## Edit an manufacturer
 
-**Common**
-
-`PATCH /api/shops/:shop_id`
+`PATCH /api/manufactures/:manufacturer_id`
 
 **Request**
 
 ```json
 {
   "name": "New name",
-  "active": false,
-  "counterparty": {"id":2}
+  "active": false
   "version": 1,
 
-}
-```
-
-**Put ShopType to Shop**
-
-`PUT /api/shops/:shop_id`
-
-```json
-{
-  "id": 1
 }
 ```
