@@ -7,11 +7,11 @@ host=localhost:8112
 
 # Current version
 
-By default, all requests to `https://{host}/api` receive the v1 version of the REST API.
+By default, all requests to `/api` receive the v1 version of the REST API.
 
 # Schema
 
-All API access is over HTTPS, and accessed from `https://{host}/api`. All data is sent and received as JSON.
+All API access is over HTTPS, and accessed from `/api`. All data is sent and received as JSON.
 Blank fields are included as `null` instead of being omitted.
 All timestamps return in ISO 8601 format:
 
@@ -50,7 +50,7 @@ Many API methods take optional parameters. For GET requests the following parame
 You can issue a GET request to the root endpoint to get all the endpoint categories that the REST API v1 supports:
 
 ```sh
-https://{host}/api
+/api
 ````
 
 # Client errors
@@ -80,7 +80,7 @@ Where possible, API v1 strives to use appropriate HTTP verbs for each action.
 Requests that return multiple items will be paginated to 200K items by default. You can specify further pages with the ?page parameter. For some resources, you can also set a custom page size up to 100 with the ?size parameter. 
 
 ```sh
-https://{host}/api/counterparties?page=2&size=100
+/api/counterparties?page=2&size=100
 ```
 
 # Cross origin resource sharing
