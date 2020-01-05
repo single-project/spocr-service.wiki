@@ -236,7 +236,7 @@ List all shops. You can use the filter query parameter to fetch issues:
 }
 ```
 
-**Put ShopType to shop**
+**Put ShopType to Shop**
 
 `PUT /api/shops/:shop_id`
 
