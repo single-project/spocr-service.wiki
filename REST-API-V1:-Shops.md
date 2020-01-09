@@ -10,18 +10,31 @@
 
 ```json
 {
-    "version": 0,
-    "id": 1,
-    "name": "s1",
-    "counterparty": {
-        "version": 0,
-        "id": 1,
-        "name": "Оптовый склад табак",
-        "active": true
-    },
-    "shopTypes": [],
-    "active": true
-}
+            "version": 0,
+            "id": 6,
+            "name": "яTSM Ростов",
+            "counterparty": {
+                "version": 0,
+                "id": 2,
+                "name": "Контагент2",
+                "active": true
+            },
+            "shopTypes": [
+                {
+                    "version": 0,
+                    "id": 2,
+                    "name": "Маркет",
+                    "manufacturer": {
+                        "version": 0,
+                        "id": 1,
+                        "name": "ООО Нестле",
+                        "active": true
+                    },
+                    "active": true
+                }
+            ],
+            "active": true
+        }
 ```
 
 ## List of shops
@@ -126,14 +139,27 @@ List all shops. You can use the filter query parameter to fetch issues:
         {
             "version": 0,
             "id": 6,
-            "name": "s6",
+            "name": "яTSM Ростов",
             "counterparty": {
                 "version": 0,
-                "id": 6,
-                "name": "яTSM Ростов",
+                "id": 2,
+                "name": "Контагент2",
                 "active": true
             },
-            "shopTypes": [],
+            "shopTypes": [
+                {
+                    "version": 0,
+                    "id": 2,
+                    "name": "Маркет",
+                    "manufacturer": {
+                        "version": 0,
+                        "id": 1,
+                        "name": "ООО Нестле",
+                        "active": true
+                    },
+                    "active": true
+                }
+            ],
             "active": true
         },
         {
