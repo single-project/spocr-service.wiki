@@ -158,7 +158,7 @@ List all shoptypes. You can use the filter query parameter to fetch issues:
 ```json
 {
   "active": false,
-  "manufacturer": {"id":3}
+  "manufacturer": {"id":3},
   "version": 0,
 }
 ```
