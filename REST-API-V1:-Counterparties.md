@@ -11,7 +11,7 @@
 ```json
 {
     "id": 1,
-    "name": "Some kind of JName",
+    "name": "Контрагент 1",
     "active": true,
     "version": 0
 }
@@ -39,34 +39,34 @@ List all counterparties. You can use the filter query parameter to fetch issues:
 {
     "content": [
         {
+            "version": 0,
             "id": 1,
-            "name": "Оптовый склад табак",
-            "active": true,
-            "version": 0
+            "name": "Контагент1",
+            "active": true
         },
         {
+            "version": 0,
+            "id": 10,
+            "name": "Контагент10",
+            "active": true
+        },
+        {
+            "version": 0,
             "id": 2,
-            "name": "Латариа",
-            "active": true,
-            "version": 0
+            "name": "Контагент2",
+            "active": true
         },
         {
+            "version": 0,
             "id": 3,
-            "name": "Пересортица",
-            "active": true,
-            "version": 0
+            "name": "Контагент3",
+            "active": true
         },
         {
+            "version": 0,
             "id": 4,
-            "name": "Недостача на складе (после ревизии)",
-            "active": true,
-            "version": 0
-        },
-        {
-            "id": 5,
-            "name": "Списание СКЛАДСКОЕ",
-            "active": true,
-            "version": 0
+            "name": "Контагент4",
+            "active": true
         }
     ],
     "pageable": {
@@ -78,12 +78,12 @@ List all counterparties. You can use the filter query parameter to fetch issues:
         "offset": 0,
         "pageSize": 5,
         "pageNumber": 0,
-        "unpaged": false,
-        "paged": true
+        "paged": true,
+        "unpaged": false
     },
-    "totalPages": 200,
-    "totalElements": 1000,
+    "totalElements": 10,
     "last": false,
+    "totalPages": 2,
     "size": 5,
     "number": 0,
     "sort": {
@@ -105,7 +105,7 @@ List all counterparties. You can use the filter query parameter to fetch issues:
 
 ```json
 {
-  "name": "New name",
+  "name": "Новое Имя",
   "active": false,
   "version": 1
 }
