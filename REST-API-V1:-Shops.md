@@ -10,18 +10,31 @@
 
 ```json
 {
-    "version": 0,
-    "id": 1,
-    "name": "s1",
-    "counterparty": {
-        "version": 0,
-        "id": 1,
-        "name": "Оптовый склад табак",
-        "active": true
-    },
-    "shopTypes": [],
-    "active": true
-}
+            "version": 0,
+            "id": 1,
+            "name": "Магазин1",
+            "counterparty": {
+                "version": 0,
+                "id": 2,
+                "name": "Контагент2",
+                "active": true
+            },
+            "shopTypes": [
+                {
+                    "version": 0,
+                    "id": 1,
+                    "name": "Супермаркет",
+                    "manufacturer": {
+                        "version": 0,
+                        "id": 1,
+                        "name": "ООО Производитель1",
+                        "active": true
+                    },
+                    "active": true
+                }
+            ],
+            "active": true
+        }
 ```
 
 ## List of shops
@@ -48,131 +61,131 @@ List all shops. You can use the filter query parameter to fetch issues:
         {
             "version": 0,
             "id": 1,
-            "name": "s1",
+            "name": "Магазин1",
             "counterparty": {
                 "version": 0,
-                "id": 1,
-                "name": "Оптовый склад табак",
+                "id": 2,
+                "name": "Контагент2",
                 "active": true
             },
-            "shopTypes": [],
-            "active": true
-        },
-        {
-            "version": 0,
-            "id": 10,
-            "name": "s10",
-            "counterparty": {
-                "version": 0,
-                "id": 10,
-                "name": "яАг Нестле Ростов 01 Жидков (уволен)",
-                "active": true
-            },
-            "shopTypes": [],
+            "shopTypes": [
+                {
+                    "version": 0,
+                    "id": 1,
+                    "name": "Супермаркет",
+                    "manufacturer": {
+                        "version": 0,
+                        "id": 1,
+                        "name": "ООО Производитель1",
+                        "active": true
+                    },
+                    "active": true
+                }
+            ],
             "active": true
         },
         {
             "version": 0,
             "id": 2,
-            "name": "s2",
+            "name": "Магазин2",
             "counterparty": {
                 "version": 0,
-                "id": 2,
-                "name": "Латариа",
+                "id": 7,
+                "name": "Контагент7",
                 "active": true
             },
-            "shopTypes": [],
+            "shopTypes": [
+                {
+                    "version": 0,
+                    "id": 1,
+                    "name": "Супермаркет",
+                    "manufacturer": {
+                        "version": 0,
+                        "id": 1,
+                        "name": "ООО Производитель1",
+                        "active": true
+                    },
+                    "active": true
+                }
+            ],
             "active": true
         },
         {
             "version": 0,
             "id": 3,
-            "name": "s3",
+            "name": "Магазин3",
             "counterparty": {
                 "version": 0,
-                "id": 3,
-                "name": "Пересортица",
+                "id": 2,
+                "name": "Контагент2",
                 "active": true
             },
-            "shopTypes": [],
+            "shopTypes": [
+                {
+                    "version": 0,
+                    "id": 2,
+                    "name": "Маркет",
+                    "manufacturer": {
+                        "version": 0,
+                        "id": 1,
+                        "name": "ООО Производитель1",
+                        "active": true
+                    },
+                    "active": true
+                }
+            ],
             "active": true
         },
         {
             "version": 0,
             "id": 4,
-            "name": "s4",
+            "name": "Магазин4",
             "counterparty": {
                 "version": 0,
-                "id": 4,
-                "name": "Недостача на складе (после ревизии)",
+                "id": 6,
+                "name": "Контагент6",
                 "active": true
             },
-            "shopTypes": [],
+            "shopTypes": [
+                {
+                    "version": 0,
+                    "id": 2,
+                    "name": "Маркет",
+                    "manufacturer": {
+                        "version": 0,
+                        "id": 1,
+                        "name": "ООО Производитель1",
+                        "active": true
+                    },
+                    "active": true
+                }
+            ],
             "active": true
         },
         {
             "version": 0,
             "id": 5,
-            "name": "s5",
+            "name": "Магазин5",
             "counterparty": {
                 "version": 0,
-                "id": 5,
-                "name": "Списание СКЛАДСКОЕ",
+                "id": 4,
+                "name": "Контагент4",
                 "active": true
             },
-            "shopTypes": [],
-            "active": true
-        },
-        {
-            "version": 0,
-            "id": 6,
-            "name": "s6",
-            "counterparty": {
-                "version": 0,
-                "id": 6,
-                "name": "яTSM Ростов",
-                "active": true
-            },
-            "shopTypes": [],
-            "active": true
-        },
-        {
-            "version": 0,
-            "id": 7,
-            "name": "s7",
-            "counterparty": {
-                "version": 0,
-                "id": 7,
-                "name": "Начальный остаток",
-                "active": true
-            },
-            "shopTypes": [],
-            "active": true
-        },
-        {
-            "version": 0,
-            "id": 8,
-            "name": "s8",
-            "counterparty": {
-                "version": 0,
-                "id": 8,
-                "name": "Веста Фудс  ООО (пост-к)",
-                "active": true
-            },
-            "shopTypes": [],
-            "active": true
-        },
-        {
-            "version": 0,
-            "id": 9,
-            "name": "s9",
-            "counterparty": {
-                "version": 0,
-                "id": 9,
-                "name": "яФилиалы",
-                "active": true
-            },
-            "shopTypes": [],
+            "shopTypes": [
+                {
+                    "version": 0,
+                    "id": 2,
+                    "name": "Маркет",
+                    "manufacturer": {
+                        "version": 0,
+                        "id": 1,
+                        "name": "ООО Производитель1",
+                        "active": true
+                    },
+                    "active": true
+                }
+            ],
             "active": true
         }
     ],
@@ -182,24 +195,24 @@ List all shops. You can use the filter query parameter to fetch issues:
             "unsorted": false,
             "empty": false
         },
-        "pageNumber": 0,
-        "pageSize": 2000,
         "offset": 0,
-        "unpaged": false,
-        "paged": true
+        "pageSize": 5,
+        "pageNumber": 0,
+        "paged": true,
+        "unpaged": false
     },
-    "totalElements": 10,
-    "totalPages": 1,
-    "last": true,
+    "totalElements": 1000,
+    "last": false,
+    "totalPages": 200,
+    "size": 5,
+    "number": 0,
     "sort": {
         "sorted": true,
         "unsorted": false,
         "empty": false
     },
-    "numberOfElements": 10,
+    "numberOfElements": 5,
     "first": true,
-    "size": 2000,
-    "number": 0,
     "empty": false
 }
 ```
@@ -213,7 +226,7 @@ List all shops. You can use the filter query parameter to fetch issues:
 ```json
 {
   "active": true,
-  "name": "shop1",
+  "name": "Магазин 99",
   "counterparty": {"id":1}
 }
 ```
@@ -228,7 +241,7 @@ List all shops. You can use the filter query parameter to fetch issues:
 
 ```json
 {
-  "name": "New name",
+  "name": "Новое Имя",
   "active": false,
   "counterparty": {"id":2}
   "version": 1,
