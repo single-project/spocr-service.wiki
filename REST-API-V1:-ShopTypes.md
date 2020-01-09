@@ -16,7 +16,7 @@
     "manufacturer": {
         "version": 0,
         "id": 1,
-        "name": "ООО Нестле",
+        "name": "ООО Производитель 1",
         "active": true
     },
     "active": true
@@ -51,7 +51,7 @@ List all shoptypes. You can use the filter query parameter to fetch issues:
             "manufacturer": {
                 "version": 0,
                 "id": 2,
-                "name": "ООО Ферреро",
+                "name": "ООО Производитель2",
                 "active": true
             },
             "active": true
@@ -63,7 +63,7 @@ List all shoptypes. You can use the filter query parameter to fetch issues:
             "manufacturer": {
                 "version": 0,
                 "id": 1,
-                "name": "ООО Нестле",
+                "name": "ООО Производитель1",
                 "active": true
             },
             "active": true
@@ -75,7 +75,7 @@ List all shoptypes. You can use the filter query parameter to fetch issues:
             "manufacturer": {
                 "version": 0,
                 "id": 1,
-                "name": "ООО Нестле",
+                "name": "ООО Производитель1",
                 "active": true
             },
             "active": true
@@ -87,7 +87,7 @@ List all shoptypes. You can use the filter query parameter to fetch issues:
             "manufacturer": {
                 "version": 0,
                 "id": 2,
-                "name": "ООО Ферреро",
+                "name": "ООО Производитель2",
                 "active": true
             },
             "active": true
@@ -99,7 +99,7 @@ List all shoptypes. You can use the filter query parameter to fetch issues:
             "manufacturer": {
                 "version": 0,
                 "id": 1,
-                "name": "ООО Нестле",
+                "name": "ООО Производитель1",
                 "active": true
             },
             "active": true
@@ -112,14 +112,14 @@ List all shoptypes. You can use the filter query parameter to fetch issues:
             "empty": false
         },
         "offset": 0,
-        "pageNumber": 0,
         "pageSize": 2000,
-        "unpaged": false,
-        "paged": true
+        "pageNumber": 0,
+        "paged": true,
+        "unpaged": false
     },
+    "totalElements": 5,
     "last": true,
     "totalPages": 1,
-    "totalElements": 5,
     "size": 2000,
     "number": 0,
     "sort": {
@@ -142,7 +142,7 @@ List all shoptypes. You can use the filter query parameter to fetch issues:
 ```json
 {
   "active": true,
-  "name": "shop-type-name",
+  "name": "Новое Имя",
   "manufacturer":{"id":2}
 }
 ```
