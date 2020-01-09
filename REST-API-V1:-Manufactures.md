@@ -12,7 +12,7 @@
 {
     "version": 0,
     "id": 1,
-    "name": "m1",
+    "name": "Производитель 1",
     "active": true
 }
 ```
@@ -41,13 +41,13 @@ List all manufactures. You can use the filter query parameter to fetch issues:
         {
             "version": 0,
             "id": 1,
-            "name": "m1",
+            "name": "Производитель 1",
             "active": true
         },
         {
             "version": 0,
             "id": 2,
-            "name": "m2",
+            "name": "Производитель 2",
             "active": true
         }
     ],
@@ -88,7 +88,7 @@ List all manufactures. You can use the filter query parameter to fetch issues:
 ```json
 {
   "active": true,
-  "name": "manufacturer2"
+  "name": "Имя производителя"
 }
 ```
 
@@ -100,7 +100,7 @@ List all manufactures. You can use the filter query parameter to fetch issues:
 
 ```json
 {
-  "name": "New name",
+  "name": "Новое Имя",
   "active": false
   "version": 1,
 
