@@ -96,7 +96,7 @@ List all counterparties. You can use the filter query parameter to fetch issues:
     "empty": false
 }
 ```
-## Add new counterparty
+## Add new Counterparty
 
 `POST /api/counterparties`
 
