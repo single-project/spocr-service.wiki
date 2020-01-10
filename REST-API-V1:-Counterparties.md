@@ -96,7 +96,16 @@ List all counterparties. You can use the filter query parameter to fetch issues:
     "empty": false
 }
 ```
+## Add new counterparty
 
+`POST /api/counterparties`
+
+```json
+{
+  "active": true,
+  "name": "Новое Имя"
+}
+```
 ## Edit an Counterparty
 
 `PATCH /api/counterparties/:counterparty_id`
