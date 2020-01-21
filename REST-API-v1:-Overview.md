@@ -75,12 +75,12 @@ Where possible, API v1 strives to use appropriate HTTP verbs for each action.
 | `PUT` |  Used for replacing resources or collections. For `PUT` requests with no `body` attribute, be sure to set the `Content-Length` header to zero. |
 | `DELETE` |  Used for deleting resources. |
 
-# Pagination
+# Pagination and Sorting
 
 Requests that return multiple items will be paginated to 200K items by default. You can specify further pages with the ?page parameter. For some resources, you can also set a custom page size up to 100 with the ?size parameter. 
 
 ```sh
-/api/counterparties?page=2&size=100
+/api/counterparties?page=2&size=100&sort=name,asc
 ```
 
 # Cross origin resource sharing
