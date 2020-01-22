@@ -39,61 +39,42 @@ List all counterparties. You can use the filter query parameter to fetch issues:
 {
     "content": [
         {
-            "version": 0,
             "id": 1,
             "name": "Контагент1",
+            "version": 0,
             "active": true
         },
         {
-            "version": 0,
             "id": 10,
             "name": "Контагент10",
+            "version": 0,
             "active": true
         },
         {
-            "version": 0,
             "id": 2,
             "name": "Контагент2",
+            "version": 0,
             "active": true
         },
         {
-            "version": 0,
             "id": 3,
             "name": "Контагент3",
+            "version": 0,
             "active": true
         },
         {
-            "version": 0,
             "id": 4,
             "name": "Контагент4",
+            "version": 0,
             "active": true
         }
     ],
-    "pageable": {
-        "sort": {
-            "sorted": true,
-            "unsorted": false,
-            "empty": false
-        },
-        "offset": 0,
-        "pageSize": 5,
-        "pageNumber": 0,
-        "paged": true,
-        "unpaged": false
-    },
-    "totalElements": 10,
-    "last": false,
     "totalPages": 2,
-    "size": 5,
-    "number": 0,
-    "sort": {
-        "sorted": true,
-        "unsorted": false,
-        "empty": false
-    },
+    "totalElements": 5,
     "numberOfElements": 5,
-    "first": true,
-    "empty": false
+    "size": 5,
+    "page": 0,
+    "sort": "name: ASC"
 }
 ```
 ## Add new Counterparty
