@@ -79,6 +79,11 @@ Requests that return multiple items will be paginated to 50 items by default and
 ```sh
 /api/counterparties?page=2&size=100&sort=name,asc
 ```
+Also, you can sort by a nested object property. For example, if you want sort shop by counterparty`s name:
+
+```sh
+/api/shops?sort=counterparty.name
+```
 
 # Cross origin resource sharing
 
