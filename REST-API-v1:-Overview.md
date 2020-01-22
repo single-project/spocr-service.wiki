@@ -22,16 +22,13 @@ All timestamps return in ISO 8601 format:
 There is one way to authenticate through SPOCR API v1. Requests that require authentication will return 401 Unauthorized.
 
 ```sh
-POST /auth/signin HTTP/1.1
-Host: localhost:8112
-Content-Type: application/json
-Cache-Control: no-cache
-Postman-Token: 061b7573-2165-cb43-5bc1-aff9af9319f6
-
-{
+curl -X POST \
+  http://localhost:8112/spocr/auth/signin \
+  -H 'content-type: application/json' \
+  -d '{
   "username":"user",
   "password":"111111"
-}
+}'
 ```
 
 # Parameters
