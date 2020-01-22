@@ -3,7 +3,7 @@
 ***
 
 This describes the resources that make up the official SPOCR REST API v1. 
-host=localhost:8112
+
 
 # Current version
 
