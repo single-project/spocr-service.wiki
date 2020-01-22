@@ -51,31 +51,12 @@ List all manufactures. You can use the filter query parameter to fetch issues:
             "active": true
         }
     ],
-    "pageable": {
-        "sort": {
-            "sorted": true,
-            "unsorted": false,
-            "empty": false
-        },
-        "pageNumber": 0,
-        "pageSize": 2000,
-        "offset": 0,
-        "unpaged": false,
-        "paged": true
-    },
-    "totalElements": 2,
-    "totalPages": 1,
-    "last": true,
-    "sort": {
-        "sorted": true,
-        "unsorted": false,
-        "empty": false
-    },
     "numberOfElements": 2,
-    "first": true,
-    "size": 2000,
-    "number": 0,
-    "empty": false
+    "page": 0,
+    "size": 50,
+    "sort": "name: ASC",
+    "totalElements": 2,
+    "totalPages": 1
 }
 ```
 
