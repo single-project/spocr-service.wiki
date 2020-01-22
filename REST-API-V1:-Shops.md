@@ -48,7 +48,7 @@ List all shops. You can use the filter query parameter to fetch issues:
 | Param  | Description  | Example |
 |---|---|---|
 | `q` | Search by part of name.  | ?q=manu|
-| `active ` |  Sign that entity is active. Available values are `true/false/*`. | ?active=true |
+| `active ` |  Sign that entity is active. Available values are `true/false`. | ?active=true |
 | `page` | Page number | ?page=1 |
 | `size` |  Page rows limit | ?size=100 |
 | `sort` |  Sorting. Available values for the direction are `asc/desc`. | ?sort=id,asc |
