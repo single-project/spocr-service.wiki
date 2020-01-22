@@ -24,7 +24,6 @@ There is one way to authenticate through SPOCR API v1. Requests that require aut
 ```sh
 POST /auth/signin HTTP/1.1
 Host: localhost:8112
-Authorization: Basic YWt1cnV0aW46MDYwNDgz
 Content-Type: application/json
 Cache-Control: no-cache
 Postman-Token: 061b7573-2165-cb43-5bc1-aff9af9319f6
@@ -41,6 +40,7 @@ Many API methods take optional parameters. For GET requests the following parame
 
 | Param  | Description  |
 |---|---|
+| `q` | search by part of a name |
 | `page` | Page number |
 | `size` |  Page rows limit |
 | `sort` |  Sorting |
@@ -71,7 +71,8 @@ Where possible, API v1 strives to use appropriate HTTP verbs for each action.
 |---|---|
 | `GET` | Used for retrieving resources. |
 | `POST` |  Used for creating resources. |
-| `PATCH` |  Used for updating resources with partial JSON data. For instance, an Issue resource has `title` and `body` attributes. A PATCH request may accept one or more of the attributes to update the resource. PATCH is a relatively new and uncommon HTTP verb, so resource endpoints also accept `POST` requests. |
+| `PATCH` |  Used for updating resources with partial JSON data. For instance, an Issue resource has `title` and `body` attributes. A PATCH request may accept one or more of the attributes to update the resource. PATCH is a relatively new and uncommon HTTP verb, so resource endpoints also accept `POST` requests. 
+`version` is required field. `version` does not need to be changed on the client - it itself changes every time the entity changes. |
 | `PUT` |  Used for replacing resources or collections. For `PUT` requests with no `body` attribute, be sure to set the `Content-Length` header to zero. |
 | `DELETE` |  Used for deleting resources. |
 
