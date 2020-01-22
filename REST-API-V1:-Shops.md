@@ -59,161 +59,64 @@ List all shops. You can use the filter query parameter to fetch issues:
 {
     "content": [
         {
-            "version": 0,
             "id": 1,
             "name": "Магазин1",
+            "version": 0,
+            "active": true,
             "counterparty": {
+                "id": 8,
+                "name": "Контагент8",
                 "version": 0,
-                "id": 2,
-                "name": "Контагент2",
                 "active": true
             },
             "shopTypes": [
                 {
+                    "id": 4,
+                    "name": "Ларек",
                     "version": 0,
-                    "id": 1,
-                    "name": "Супермаркет",
+                    "active": true,
                     "manufacturer": {
+                        "id": 2,
+                        "name": "ООО Производитель2",
                         "version": 0,
-                        "id": 1,
-                        "name": "ООО Производитель1",
                         "active": true
-                    },
-                    "active": true
+                    }
                 }
-            ],
-            "active": true
+            ]
         },
         {
+            "id": 10,
+            "name": "Магазин10",
             "version": 0,
-            "id": 2,
-            "name": "Магазин2",
+            "active": true,
             "counterparty": {
-                "version": 0,
-                "id": 7,
-                "name": "Контагент7",
-                "active": true
-            },
-            "shopTypes": [
-                {
-                    "version": 0,
-                    "id": 1,
-                    "name": "Супермаркет",
-                    "manufacturer": {
-                        "version": 0,
-                        "id": 1,
-                        "name": "ООО Производитель1",
-                        "active": true
-                    },
-                    "active": true
-                }
-            ],
-            "active": true
-        },
-        {
-            "version": 0,
-            "id": 3,
-            "name": "Магазин3",
-            "counterparty": {
-                "version": 0,
-                "id": 2,
-                "name": "Контагент2",
-                "active": true
-            },
-            "shopTypes": [
-                {
-                    "version": 0,
-                    "id": 2,
-                    "name": "Маркет",
-                    "manufacturer": {
-                        "version": 0,
-                        "id": 1,
-                        "name": "ООО Производитель1",
-                        "active": true
-                    },
-                    "active": true
-                }
-            ],
-            "active": true
-        },
-        {
-            "version": 0,
-            "id": 4,
-            "name": "Магазин4",
-            "counterparty": {
-                "version": 0,
-                "id": 6,
-                "name": "Контагент6",
-                "active": true
-            },
-            "shopTypes": [
-                {
-                    "version": 0,
-                    "id": 2,
-                    "name": "Маркет",
-                    "manufacturer": {
-                        "version": 0,
-                        "id": 1,
-                        "name": "ООО Производитель1",
-                        "active": true
-                    },
-                    "active": true
-                }
-            ],
-            "active": true
-        },
-        {
-            "version": 0,
-            "id": 5,
-            "name": "Магазин5",
-            "counterparty": {
-                "version": 0,
                 "id": 4,
                 "name": "Контагент4",
+                "version": 0,
                 "active": true
             },
             "shopTypes": [
                 {
+                    "id": 5,
+                    "name": "Прилавок",
                     "version": 0,
-                    "id": 2,
-                    "name": "Маркет",
+                    "active": true,
                     "manufacturer": {
+                        "id": 2,
+                        "name": "ООО Производитель2",
                         "version": 0,
-                        "id": 1,
-                        "name": "ООО Производитель1",
                         "active": true
-                    },
-                    "active": true
+                    }
                 }
-            ],
-            "active": true
+            ]
         }
     ],
-    "pageable": {
-        "sort": {
-            "sorted": true,
-            "unsorted": false,
-            "empty": false
-        },
-        "offset": 0,
-        "pageSize": 5,
-        "pageNumber": 0,
-        "paged": true,
-        "unpaged": false
-    },
-    "totalElements": 1000,
-    "last": false,
-    "totalPages": 200,
-    "size": 5,
-    "number": 0,
-    "sort": {
-        "sorted": true,
-        "unsorted": false,
-        "empty": false
-    },
-    "numberOfElements": 5,
-    "first": true,
-    "empty": false
+    "totalPages": 500,
+    "totalElements": 2,
+    "numberOfElements": 2,
+    "size": 2,
+    "page": 0,
+    "sort": "name: ASC"
 }
 ```
 
