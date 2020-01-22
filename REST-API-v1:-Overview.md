@@ -77,7 +77,7 @@ Where possible, API v1 strives to use appropriate HTTP verbs for each action.
 
 # Pagination and Sorting
 
-Requests that return multiple items will be paginated to 200K items by default. You can specify further pages with the ?page parameter. For some resources, you can also set a custom page size up to 100 with the ?size parameter. 
+Requests that return multiple items will be paginated to 50 items by default and sorted by `name` ascending. You can specify further pages with the ?page parameter. For some resources, you can also set a custom page size up to 100 with the ?size parameter. You can specify sorting field name and direction with the ?sort parameter.
 
 ```sh
 /api/counterparties?page=2&size=100&sort=name,asc
