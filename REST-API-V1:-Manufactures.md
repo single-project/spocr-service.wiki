@@ -101,7 +101,7 @@ List all manufactures. You can use the filter query parameter to fetch issues:
 ```json
 {
   "name": "Новое Имя",
-  "active": false
+  "active": false,
   "version": 1,
 
 }
