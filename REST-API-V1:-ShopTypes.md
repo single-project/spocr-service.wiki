@@ -25,7 +25,7 @@
 
 ## List of shoptypes
 
-List all shoptypes. You can use the filter query parameter to fetch issues:
+List all shoptypes. You can use the filter query parameter to fetch shoptypes:
 
 `GET /api/shoptypes`
 
