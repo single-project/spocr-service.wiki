@@ -19,7 +19,7 @@
 
 ## List of counterparties
 
-List all counterparties. You can use the filter query parameter to fetch issues:
+List all counterparties. You can use the filter query parameter to fetch counterparties:
 
 `GET /api/counterparties`
 
