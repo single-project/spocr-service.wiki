@@ -19,7 +19,7 @@
 
 ## List of manufactures
 
-List all manufactures. You can use the filter query parameter to fetch issues:
+List all manufactures. You can use the filter query parameter to fetch manufactures:
 
 `GET /api/manufactures`
 
