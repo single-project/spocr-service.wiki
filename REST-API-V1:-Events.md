@@ -2,7 +2,7 @@
 
 ## List of events
 
-List all events. You can use the filter query parameter to fetch issues:
+List all events. You can use the filter query parameter to fetch events:
 
 `GET /api/events`
 
