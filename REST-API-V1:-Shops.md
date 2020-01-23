@@ -39,7 +39,7 @@
 
 ## List of shops
 
-List all shops. You can use the filter query parameter to fetch issues:
+List all shops. You can use the filter query parameter to fetch shops:
 
 `GET /api/shops`
 
