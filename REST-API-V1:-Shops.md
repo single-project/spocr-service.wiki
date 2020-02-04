@@ -146,7 +146,7 @@ List all shops. You can use the filter query parameter to fetch shops:
 {
   "name": "Новое Имя",
   "active": false,
-  "counterparty": {"id":2}
+  "counterparty": {"id":2},
   "version": 1,
 
 }
