@@ -1,11 +1,11 @@
-# Overview
+### Overview
 
 ***
 
 This describes the resources that make up the official SPOCR REST API v1. 
 
 
-## Current version
+### Current version
 
 By default, all requests to `/api` receive the v1 version of the REST API.
 
