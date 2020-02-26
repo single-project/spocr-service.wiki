@@ -151,13 +151,3 @@ List all shops. You can use the filter query parameter to fetch shops:
 
 }
 ```
-
-**Put ShopType to Shop**
-
-`PUT /api/shops/:shop_id`
-
-```json
-{
-  "id": 1
-}
-```
