@@ -9,7 +9,7 @@ This describes the resources that make up the official SPOCR REST API v1.
 
 By default, all requests to `/api` receive the v1 version of the REST API.
 
-## Schema
+### Schema
 
 All API access is over HTTPS, and accessed from `/api`. All data is sent and received as JSON.
 Blank fields are included as `null` instead of being omitted.
@@ -17,7 +17,7 @@ All timestamps return in ISO 8601 format:
 
 `YYYY-MM-DDTHH:MM:SSZ`
 
-## Authentication
+### Authentication
 
 There is one way to authenticate through SPOCR API v1. Requests that require authentication will return 401 Unauthorized.
 
@@ -31,7 +31,7 @@ curl -X POST \
 }'
 ```
 
-## Parameters
+### Parameters
 
 Many API methods take optional parameters. For GET requests the following parameters can be used to request a list of entities:
 
@@ -42,7 +42,7 @@ Many API methods take optional parameters. For GET requests the following parame
 | `size` |  Page rows limit |
 | `sort` |  Sorting |
 
-## Root endpoint
+### Root endpoint
 
 You can issue a GET request to the root endpoint to get all the endpoint categories that the REST API v1 supports:
 
@@ -50,7 +50,7 @@ You can issue a GET request to the root endpoint to get all the endpoint categor
 /api
 ````
 
-## Client errors
+### Client errors
 
 There are three possible types of client errors on API calls that receive request bodies:
 
@@ -60,7 +60,7 @@ There are three possible types of client errors on API calls that receive reques
 
 Resources may also send custom validation errors (where code is custom). Custom errors will always have a message field describing the error
 
-## HTTP verbs
+### HTTP verbs
 
 Where possible, API v1 strives to use appropriate HTTP verbs for each action.
 
@@ -72,7 +72,7 @@ Where possible, API v1 strives to use appropriate HTTP verbs for each action.
 | `PUT` |  Used for replacing resources or collections. For `PUT` requests with no `body` attribute, be sure to set the `Content-Length` header to zero. |
 | `DELETE` |  Not available at all |
 
-## Pagination and Sorting
+### Pagination and Sorting
 
 Requests that return multiple items will be paginated to 50 items by default and sorted by `name` ascending. You can specify further pages with the ?page parameter. For some resources, you can also set a custom page size up to 100 with the ?size parameter. You can specify sorting field name and direction with the ?sort parameter.
 
@@ -85,10 +85,10 @@ Also, you can sort by a nested object property. For example, if you want sort sh
 /api/shops?sort=counterparty.name
 ```
 
-## Cross origin resource sharing
+### Cross origin resource sharing
 
 The API supports Cross Origin Resource Sharing (CORS) for AJAX requests from any origin. You can read the [CORS W3C Recommendation](http://www.w3.org/TR/cors/), or [this intro](http://code.google.com/p/html5security/wiki/CrossOriginRequestSecurity) from the HTML 5 Security Guide.
 
-## Internalization
+### Internalization
 
 Service determine the current locale based on the Accept-Language header. Available headers are: ru, en.
