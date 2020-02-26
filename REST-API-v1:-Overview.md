@@ -88,3 +88,7 @@ Also, you can sort by a nested object property. For example, if you want sort sh
 # Cross origin resource sharing
 
 The API supports Cross Origin Resource Sharing (CORS) for AJAX requests from any origin. You can read the [CORS W3C Recommendation](http://www.w3.org/TR/cors/), or [this intro](http://code.google.com/p/html5security/wiki/CrossOriginRequestSecurity) from the HTML 5 Security Guide.
+
+# Internalization
+
+Service determine the current locale based on the Accept-Language header. Available headers are: ru, en.
