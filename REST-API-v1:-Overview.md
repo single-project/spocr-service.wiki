@@ -68,7 +68,7 @@ Where possible, API v1 strives to use appropriate HTTP verbs for each action.
 |---|---|
 | `GET` | Used for retrieving resources. |
 | `POST` |  Used for creating resources. |
-| `PATCH` |  Used for updating resources with partial JSON data. For instance, an Issue resource has `title` and `body` attributes. A PATCH request may accept one or more of the attributes to update the resource. PATCH is a relatively new and uncommon HTTP verb, so resource endpoints also accept `POST` requests. `version` is required field. `version` does not need to be changed on the client - it itself changes every time the entity changes. |
+| `PATCH` |  Used for updating resources. For instance, an Issue resource has `title` and `body` attributes. A PATCH request may accept one or more of the attributes to update the resource. `updatedFields` is array of changed field names. `version` is required field. `version` does not need to be changed on the client - it itself changes every time the entity changes. |
 | `PUT` |  Used for replacing resources or collections. For `PUT` requests with no `body` attribute, be sure to set the `Content-Length` header to zero. |
 | `DELETE` |  Not available at all |
 
