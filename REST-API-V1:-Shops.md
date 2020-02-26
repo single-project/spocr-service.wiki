@@ -144,6 +144,7 @@ List all shops. You can use the filter query parameter to fetch shops:
 
 ```json
 {
+  "id": 1,
   "name": "Новое Имя",
   "active": false,
   "counterparty": {"id":2},
